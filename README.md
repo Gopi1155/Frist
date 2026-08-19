@@ -1,4 +1,5 @@
-👋 Hey, I'm Gopi Chandu
+*👋 Hey, I'm Gopi Chandu*
+
 💻 B.Tech IT Student | Full-Stack Developer | Tech Enthusiast
 
 I'm a B.Tech Information Technology student passionate about building practical software solutions and exploring modern technologies.
